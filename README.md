@@ -23,7 +23,7 @@ A fun, responsive landing page for a fictional dog-matching app — built with H
 
 - **HTML5** — Semantic structure
 - **CSS3** — Flexbox layout, custom styling, responsive design
-- **Bootstrap** — Grid system and component styling
+- **Bootstrap** — Grid system and component styling (bundled locally in `js/`)
 
 ---
 
@@ -43,8 +43,9 @@ Open `index.html` in your browser — no build step required.
 ```
 tindog/
 ├── index.html        # Page markup
-├── css/
-│   └── styles.css    # Custom styles
+├── css/              # Custom styles
+├── js/               # Bootstrap JS (bundled locally)
+├── webfonts/         # Icon & web font files
 └── images/           # iPhone mockup, dog photos, press logos
 ```
 
