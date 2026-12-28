@@ -1,60 +1,13 @@
-# 🐾 TinDog — Tinder for Dogs
+# TinDog
 
-A fun, responsive landing page for a fictional dog-matching app — built with HTML & CSS as one of my early web development projects. Inspired by the Tinder UI, rebranded for dogs. 🐶❤️
+One of my early HTML and CSS projects, inspired by Tinder and reimagined as a landing page for a fictional dog-matching app.
 
-🔗 **Live Demo:** [kamel1bss.github.io/tindog](https://kamel1bss.github.io/tindog/)
+[View TinDog](https://kamel1bss.github.io/tindog/) and use the arrows to switch testimonials. Then resize the pricing section. On a wide screen all three plans sit side by side. At medium widths the Mastiff card gets a row of its own, and on a phone the plans stack.
 
----
+The [page markup](index.html) uses Bootstrap’s grid, collapsing menu and carousel. [My stylesheet](css/main.css) handles the presentation. The download and signup buttons are part of the design.
 
-## 📄 Sections
+Open `index.html` in a browser to try it locally. No build step is needed.
 
-| Section | Description |
-|---------|-------------|
-| **Hero** | Bold coral background with headline, App Store & Play Store download buttons, and an iPhone mockup |
-| **Features** | Three feature highlights — Easy to use, Elite Clientele, Guaranteed to work |
-| **Testimonials** | Two dog owner quotes with profile photos and press logos (TechCrunch, TNW, Business Insider, Mashable) |
-| **Pricing** | Three-tier plan cards — Chihuahua (Free), Labrador ($49/mo), Mastiff ($99/mo) |
-| **CTA** | Final download call-to-action banner |
-| **Footer** | Copyright |
+![Coral TinDog landing page with two download buttons and a tilted phone](docs/tindog.jpg)
 
----
-
-## 🛠️ Built With
-
-- **HTML5** — Semantic structure
-- **CSS3** — Flexbox layout, custom styling, responsive design
-- **Bootstrap** — Grid system and component styling (bundled locally in `js/`)
-
----
-
-## 🚀 Getting Started
-
-```bash
-git clone https://github.com/kamel1bss/tindog.git
-cd tindog
-```
-
-Open `index.html` in your browser — no build step required.
-
----
-
-## 📁 Project Structure
-
-```
-tindog/
-├── index.html        # Page markup
-├── css/              # Custom styles
-├── js/               # Bootstrap JS (bundled locally)
-├── webfonts/         # Icon & web font files
-└── images/           # iPhone mockup, dog photos, press logos
-```
-
----
-
-## 🎓 About
-
-One of my first HTML & CSS projects, built to practice Bootstrap layout, responsive design, and recreating a polished product landing page from scratch. The concept — Tinder but for dogs — made it a fun one to build.
-
----
-
-Made with ❤️ by Kamel — © 2018 TinDog
+Made by Kamel · © 2018 TinDog
